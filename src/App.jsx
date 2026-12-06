@@ -15,7 +15,7 @@ function App() {
   const isValid=
   loanAmount!=="" && interestRate!=="" && loanTenure!=="" &&
   Number.isFinite(principal) && Number.isFinite(annualRate) && Number.isFinite(years) &&
-  principal > 0 && annualRate >= 0 && years> 0 && years <=30;
+  principal > 0 && annualRate >= 0 && annualRate <= 100 && years >=1 && years <=30;
 
   // Convert annual interest into monthly interest
   const monthlyRate = annualRate / 12 / 100;
